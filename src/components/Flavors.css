@@ -1,0 +1,92 @@
+.flavors-section {
+  padding: 80px 20px;
+  background-color: #f7f1f0; 
+  text-align: center;
+}
+
+.flavors-section h2 {
+  font-size: 3em;
+  color: #c9405d; 
+  margin-bottom: 50px;
+  font-family: 'Georgia', serif; 
+}
+
+.flavor-grid {
+  display: grid;
+  /* 4 columns jab jagah ho minimum 250px per column */
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto 40px auto;
+}
+
+/* Card Styling */
+.flavor-card {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1); 
+  padding: 25px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+}
+
+.flavor-card:hover {
+  transform: translateY(-5px); 
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15); 
+}
+
+.flavor-card img {
+  width: 100%;
+  height: 200px; 
+  object-fit: cover;
+  border-radius: 8px; 
+  margin-bottom: 15px;
+  transition: transform 0.3s ease;
+}
+
+.flavor-card:hover img {
+    transform: scale(1.03); 
+}
+
+.flavor-card h3 {
+  font-size: 1.6em;
+  color: #c9405d;
+  margin-bottom: 10px;
+}
+
+.flavor-card p {
+  font-size: 1em;
+  color: #666;
+  margin-bottom: 15px;
+  min-height: 45px;
+}
+
+/* Price  Styling */
+.flavor-card .price {
+    display: inline-block;
+    background-color: #ff91a4; 
+    color: white;
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 1.1em;
+    letter-spacing: 0.5px;
+}
+
+.view-more-button {
+  background-color: #c9405d;
+  color: white;
+  padding: 15px 35px;
+  border: none;
+  border-radius: 50px;
+  font-size: 1.2em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.view-more-button:hover {
+  background-color: #9c3047;
+  transform: translateY(-2px);
+}
